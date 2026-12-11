@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vạn An Travel · Bản 4</title>
+<meta name="description" content="Bản thử 4: giữ bố cục Figma 2026, sửa theo báo cáo audit. Dữ liệu mẫu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,600;1,700&display=swap&subset=vietnamese" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2611-43">
+</head>
+<body>
+<a class="bo-qua" href="#noi-dung" data-bo-qua>Tới nội dung chính</a>
+
+<div class="dai-ban">
+  <div class="khung dai-ban__trong">
+    <span>Bản 4 · Figma chỉnh theo audit · dữ liệu mẫu</span>
+    
+  </div>
+</div>
+
+<header class="dau" id="dau">
+  <div class="khung dau__trong">
+    <a class="dau__logo" href="#/" aria-label="Vạn An Travel, về trang chủ">
+      <img src="../chung/logo.png" alt="Vạn An Travel" width="150" height="47">
+    </a>
+    <nav class="menu" id="menu" aria-label="Menu chính"></nav>
+    <div class="dau__tim-bao">
+      <button class="dau__tim" type="button" id="nut-tim" aria-expanded="false" aria-controls="tim-dau" aria-label="Tìm tour"><span class="i i-tim" aria-hidden="true"></span></button>
+      <div class="tim-dau" id="tim-dau" hidden>
+        <div class="tim-dau__trong">
+          <form class="tim-gon tim-gon--dau" id="tim-dau-form" role="search" novalidate>
+            <label class="an" for="tim-dau-nhap">Tìm tour theo điểm đến</label>
+            <div class="tim-gon__o"><span class="i i-tim" aria-hidden="true"></span>
+              <input class="tim-gon__nhap" id="tim-dau-nhap" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="tim-dau-gy" autocomplete="off" placeholder="Bạn muốn đi đâu? Sầm Sơn, Hạ Long">
+              <ul class="tim-gon__goi-y" id="tim-dau-gy" role="listbox" aria-label="Gợi ý điểm đến và tour" hidden></ul>
+            </div>
+            <button class="nut nut--cam" type="submit">Tìm tour</button>
+          </form>
+          <button class="tim-dau__dong" type="button" id="tim-dau-dong" aria-label="Đóng ô tìm"><span class="i i-dong" aria-hidden="true"></span></button>
+        </div>
+      </div>
+    </div>
+    <a class="dau__goi" href="#/" data-lien-he="goi"><span class="i i-goi" aria-hidden="true"></span><span class="dau__so"></span></a>
+    <button class="nut nut--cam nut--nho dau__bg" type="button" data-toi="dn-form">Nhận báo giá trong 2 giờ</button>
+    <button class="dau__mo-menu" type="button" aria-expanded="false" aria-controls="menu-dt" id="nut-menu">
+      <span class="i i-menu" aria-hidden="true"></span><span>Menu</span>
+    </button>
+  </div>
+  <div class="menu-dt" id="menu-dt" hidden></div>
+</header>
+
+<main id="noi-dung" tabindex="-1"></main>
+
+<footer class="chan" id="chan"></footer>
+
+<div class="cum-noi" role="group" aria-label="Liên hệ nhanh">
+  <button class="cum-noi__bg" type="button" data-toi="dn-form">Báo giá 2 giờ</button>
+  <button class="cum-noi__chat" type="button" data-chat aria-controls="chat" aria-expanded="false">
+    <span class="i i-tro-chuyen" aria-hidden="true"></span><span class="cum-noi__chu">Chat trực tuyến</span><span class="cum-noi__cham" aria-hidden="true"></span>
+  </button>
+  <button class="cum-noi__phu" type="button" data-lien-he="zalo" aria-label="Chat Zalo với Vạn An">
+    <span class="i i-chat" aria-hidden="true"></span><span class="cum-noi__chu">Zalo</span>
+  </button>
+  <button class="cum-noi__phu" type="button" data-lien-he="goi" aria-label="Gọi điện cho Vạn An">
+    <span class="i i-goi" aria-hidden="true"></span><span class="cum-noi__chu">Gọi</span>
+  </button>
+</div>
+
+<section class="chat" id="chat" role="dialog" aria-modal="false" aria-labelledby="chat-tieu" hidden>
+  <header class="chat__dau">
+    <span class="chat__anh" aria-hidden="true">VA</span>
+    <div class="chat__ten"><h2 id="chat-tieu">Chat trực tuyến</h2><p><span class="cham-xanh" aria-hidden="true"></span>Điều hành đang trực</p></div>
+    <span class="chat__thu">bản thử</span>
+    <button type="button" class="chat__dong" data-dong-chat aria-label="Đóng khung chat"><span class="i i-dong" aria-hidden="true"></span></button>
+  </header>
+  <div class="chat__than" id="chat-than" aria-live="polite"></div>
+  <div class="chat__nhanh" id="chat-nhanh" role="group" aria-label="Câu hỏi nhanh"></div>
+  <form class="chat__go" id="chat-form" novalidate>
+    <label class="an" for="chat-o">Nhập câu hỏi</label>
+    <input class="o" id="chat-o" type="text" autocomplete="off" placeholder="Nhập câu hỏi của bạn">
+    <button class="chat__gui" type="submit" aria-label="Gửi tin nhắn"><span class="i i-gui" aria-hidden="true"></span></button>
+  </form>
+  <p class="chat__ghi">Bản thử: tin nhắn không gửi đi đâu. Trên site thật, điều hành trả lời trong giờ làm việc.</p>
+</section>
+
+<dialog class="hop" id="hop-lien-he" aria-labelledby="hop-tieu-de">
+  <form method="dialog" class="hop__trong">
+    <h2 id="hop-tieu-de">Chat Zalo</h2>
+    <p id="hop-loi"></p>
+    <p class="hop__phu">Đây là bản thử để xem luồng. Bấm nút không rời trang.</p>
+    <button class="nut nut--xanh" value="dong">Đã hiểu</button>
+  </form>
+</dialog>
+
+<script>(function(){if(new URLSearchParams(location.search).get("tinh"))document.documentElement.dataset.tinh="1";})();</script>
+<script src="../chung/du-lieu.js?v=2611-2"></script>
+<script src="../chung/bai-nhat-ban.js?v=2611-1" onerror="this.remove()"></script>
+<script src="app.js?v=2611-36"></script>
+</body>
+</html>
